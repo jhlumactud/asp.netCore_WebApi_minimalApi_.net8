@@ -88,6 +88,7 @@ UserEndpoints.MapUserEndpoints(app);
 app.Run();
 
 // ====================== Record Types ======================
+// record is similar to a class, but designed for data containers (like DTOs).
 record RegisterRequest(string Username, string Password, string FullName, string Email);
 record LoginRequest(string Username, string Password);
 record RefreshRequest(string RefreshToken);
